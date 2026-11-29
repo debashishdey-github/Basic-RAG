@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local files
+.DS_Store
+*.log
+SESSION_LOG.md
